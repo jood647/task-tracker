@@ -6,7 +6,7 @@ A web-based task management application built with**Laravel** for **COMP-315 (We
 *Student 2 Shahd Omar – 202503282
 *Student 3 Nouf Awaji – 202502765
 *Student 4 Jory Wadia – 202504588
-
+*Student 5 Layan Abdullah - 202503299
 ## Technologies Used
 * **Backend: Laravel Framework (PHP)
 * **Frontend: HTML5, Bootstrap 5, Blade Templating Engine
